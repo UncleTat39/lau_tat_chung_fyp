@@ -1,0 +1,5 @@
+Create environment command: 
+python3 -m venv .venv
+
+Activate environment command: 
+source .venv/bin/activate
