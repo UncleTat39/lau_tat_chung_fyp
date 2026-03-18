@@ -1,5 +1,24 @@
+download venv
+sudo apt install python3-venv
+
 Create environment command: 
 python3 -m venv .venv
 
 Activate environment command: 
 source .venv/bin/activate
+
+cuda12 test 1:
+wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/arm64/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i cuda-keyring_1.1-1_all.deb
+sudo apt-get update
+sudo apt-get -y install cusparselt-cuda-12
+sudo apt-get -y install cudss
+sudo apt-get install -y python3-pip libopenblas-dev libcusparselt-dev
+sudo apt-get install -y cuda-cupti-12-6
+python3 -m pip install torch==2.8.0 torchvision==0.23.0 --index-url=https://pypi.jetson-ai-lab.io/jp6/cu126
+
+install yolo:
+pip install -U ultralytics
+
+install numpy
+pip install "numpy==1.26.4"
