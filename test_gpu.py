@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 
 # 1. 加载模型并推送到 GPU
-model = YOLO("yolov8n.pt").to('cuda')
+model = YOLO("AI_model/yolo_people/best.pt").to('cuda')
 
 # 2. 打开 USB 摄像头
 # 通常 0 是内置摄像头或第一个 USB 摄像头，1 是第二个
