@@ -20,5 +20,8 @@ python3 -m pip install torch==2.8.0 torchvision==0.23.0 --index-url=https://pypi
 install yolo:
 pip install -U ultralytics
 
-install numpy
-pip install "numpy==1.26.4"
+uninstall openCV
+pip uninstall -y opencv-python opencv-contrib-python opencv-python-headless
+
+install numpy and openCV
+pip install "numpy==1.26.4" "opencv-python==4.8.1.78"
