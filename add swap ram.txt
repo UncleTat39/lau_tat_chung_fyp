@@ -1,0 +1,17 @@
+创建交换文件
+sudo fallocate -l 8G /swapfile
+
+设置文件权限
+sudo chmod 600 /swapfile
+
+格式化为交换空间
+sudo mkswap /swapfile
+
+启用交换文件
+sudo swapon /swapfile
+
+设置永久生效
+echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+
+验证结果
+free -h
